@@ -2,8 +2,6 @@
 
 > Seu agregador de links pessoal, dinâmico e com visual moderno.
 
-![Project Preview](https://via.placeholder.com/1200x600/23a6d5/ffffff?text=Preview+do+Projeto) 
-*(Dica: Substitua esse link acima por um print ou GIF real do seu projeto funcionando)*
 
 ## 💻 Sobre o Projeto
 
